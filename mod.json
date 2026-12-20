@@ -11,7 +11,7 @@
 	"version": "v1.0.0",
 	"developer": "PenguinLord677",
 	"description": "Displays a live scrolling rhythm bar comparing your clicks to the song's BPM.",
-	"repository": "https://github.com",
+	"repository": "https://github.com/370noscope37-stack/input-rhythm-visualizer",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	},
