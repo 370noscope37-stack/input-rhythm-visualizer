@@ -1,0 +1,73 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "penguinlord677.input-rhythm-visualizer",
+	"name": "Input Rhythm Visualizer",
+	"version": "v1.0.0",
+	"developer": "PenguinLord677",
+	"description": "Displays a live scrolling rhythm bar comparing your clicks to the song's BPM.",
+	"repository": "https://github.com",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"bpm": {
+			"type": "float",
+			"name": "Song BPM",
+			"description": "Beats per minute used for the rhythm visualizer bar.",
+			"default": 120.0,
+			"min": 40.0,
+			"max": 400.0,
+			"control": {
+				"slider": true,
+				"input": true
+			}
+		},
+		"bar-theme": {
+			"type": "string",
+			"name": "Bar Style",
+			"description": "Choose a custom solid color or a special gradient/animated style.",
+			"default": "Custom Color",
+			"one-of": [
+				"Custom Color",
+				"Rainbow",
+				"Black & Grey",
+				"Silver"
+			]
+		},
+		"bar-color": {
+			"type": "rgba",
+			"name": "Custom Bar Color",
+			"description": "Used when Bar Style is set to Custom Color.",
+			"default": [0, 0, 0, 140]
+		},
+		"bar-glow": {
+			"type": "bool",
+			"name": "Glowing Border",
+			"description": "Adds a soft outer glow and crisp border around the rhythm bar.",
+			"default": true
+		},
+		"glow-thickness": {
+			"type": "float",
+			"name": "Glow Thickness",
+			"description": "Adjusts the thickness and spread of the glowing border.",
+			"default": 0.5,
+			"min": 0.5,
+			"max": 10.0,
+			"control": {
+				"slider": true,
+				"input": true
+			}
+		}
+	}
+}
+
+
+
+
+
